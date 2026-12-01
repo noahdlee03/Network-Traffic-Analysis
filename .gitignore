@@ -1,0 +1,6 @@
+# Private investigation materials
+.important/
+
+# Raw Wireshark captures
+*.pcap
+*.pcapng
